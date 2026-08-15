@@ -4,6 +4,10 @@
   "description": "User-confirmed DSH Index discovery, install preparation, issue drafts, and community report drafts for DeepSeek Harness.",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lijma/dsh-plugin-marketplace"
+  },
   "publishConfig": {
     "access": "public"
   },
