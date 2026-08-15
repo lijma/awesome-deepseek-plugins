@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plugin-marketplace
+      name: '@dshindex/dsh-plugin-marketplace'

@@ -1,0 +1,9 @@
+.github/
+docs/
+scripts/
+src/
+tests/
+.env
+.env.*
+!.env.example
+coverage/

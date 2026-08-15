@@ -1,0 +1,48 @@
+{
+  "name": "@dshindex/dsh-plugin-marketplace",
+  "version": "0.1.0",
+  "description": "User-confirmed DSH Index discovery, install preparation, issue drafts, and community report drafts for DeepSeek Harness.",
+  "license": "MIT",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "exports": {
+    ".": "./dist/host/index.js",
+    "./client": "./dist/client/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-index": "bin/dsh-index.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:coverage": "c8 --all --check-coverage --lines 100 --functions 100 --branches 100 --statements 100 --include='src/**/*.js' --reporter=text --reporter=lcov node --test tests/*.test.mjs",
+    "check": "npm run build && npm run test:coverage",
+    "prepack": "npm run check"
+  },
+  "devDependencies": {
+    "c8": "^10.1.3"
+  }
+}
