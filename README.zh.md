@@ -5,6 +5,8 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![DSH Index](https://img.shields.io/badge/DSH%20Index-dshindex.dev-47848F)](https://dshindex.dev)
 
+[English](README.md) · **中文**
+
 ![Marketplace：搜索技能来源，并把安装提示加入当前 Harness 消息框](assets/marketplace-skill-install.gif)
 
 ## 它是什么

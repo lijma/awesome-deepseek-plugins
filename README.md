@@ -5,6 +5,8 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![DSH Index](https://img.shields.io/badge/DSH%20Index-dshindex.dev-47848F)](https://dshindex.dev)
 
+**English** · [中文](README.zh.md)
+
 ![Marketplace: search a skill source and add its install prompt to the active Harness message box](assets/marketplace-skill-install.gif)
 
 ## What it is
